@@ -23,24 +23,48 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "0.1.0",
-      "file_name": "downloads/app.rpk",
-      "versionCode": 1
+      "version": "0.1.1",
+      "file_name": "downloads/com.kidming.minihandheld.release.0.1.1.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.1",
+          "content": "修复部分游戏分数一直显示 000、切换游戏后最高分串档的问题。\n优化打砖块的碰撞和重新发球，改善长时间游玩时的流畅度。"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "0.1.0",
-      "file_name": "downloads/app.rpk",
-      "versionCode": 1
+      "version": "0.1.1",
+      "file_name": "downloads/com.kidming.minihandheld.release.0.1.1.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.1",
+          "content": "修复部分游戏分数一直显示 000、切换游戏后最高分串档的问题。\n优化打砖块的碰撞和重新发球，改善长时间游玩时的流畅度。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "0.1.0",
-      "file_name": "downloads/app.rpk",
-      "versionCode": 1
+      "version": "0.1.1",
+      "file_name": "downloads/com.kidming.minihandheld.release.0.1.1.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.1",
+          "content": "修复部分游戏分数一直显示 000、切换游戏后最高分串档的问题。\n优化打砖块的碰撞和重新发球，改善长时间游玩时的流畅度。"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "0.1.0",
-      "file_name": "downloads/app.rpk",
-      "versionCode": 1
+      "version": "0.1.1",
+      "file_name": "downloads/com.kidming.minihandheld.release.0.1.1.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.1",
+          "content": "修复部分游戏分数一直显示 000、切换游戏后最高分串档的问题。\n优化打砖块的碰撞和重新发球，改善长时间游玩时的流畅度。"
+        }
+      ]
     }
   },
   "ext": {
